@@ -10,7 +10,7 @@ Nesta tela o usuário poderá ir rolando a tela para baixo e ir explorando vári
 - [SingleChildScrollView](https://api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html)
 
 ## Tela Desenvolvida
-[[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/gameplay.png]]
+[[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/mecanicas.png]]
 <br><br>
 Esta tela não sofreu muitas alterações na visão de programação, porém seu desing foi alterado para ficar melhor visualmente, adicionando mais elementos para explicar melhor a história do jogo.
 ## Widgets Adicionados:
