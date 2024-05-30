@@ -7,16 +7,16 @@ O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris po
 https://youtu.be/opA41VvDlDg
 
 ## Programas/Recursos Utilizados:
-- Visual Studio Code: O Visual Studio Code é um editor de código-fonte desenvolvido pela Microsoft para Windows, Linux e macOS.
-- Flutter: Flutter é um kit de desenvolvimento de software de interface de usuário, de código aberto, criado pela empresa Google em 2015, baseado na linguagem de programação Dart.
+- [Visual Studio Code](https://code.visualstudio.com)
+- [Flutter](https://flutter.dev)
 - **Widgets Utilizados:**:
-  - [AppBar](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/AppBar)
-  - [Image](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Image)
-  - [Text](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Text)
-  - [IconButton](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/IconButton)
-  - [SingleChildScrollView](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/SingleChildScrollView)
-  - [CarouselSlider](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/CarouselSlider)
-## Diagramação do Projeto
+  - [Image](https://api.flutter.dev/flutter/widgets/Image-class.html)
+  - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
+  - [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
+  - [ElevatedButton](https://api.flutter.dev/flutter/material/ElevatedButton-class.html)
+  - [SingleChildScrollView](https://api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html)
+
+## Funcionalidade das Telas do Aplicativo
 - **[Navegação das telas](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Navega%C3%A7%C3%A3o-de-Telas)**
   - [Tela de Inicio](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Tela-de-In%C3%ADcio)
   - [Bestiário](https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/wiki/Besti%C3%A1rio)
