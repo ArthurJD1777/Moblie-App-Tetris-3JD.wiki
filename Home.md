@@ -19,6 +19,6 @@ https://youtu.be/opA41VvDlDg
 ## Funcionalidade das Telas do Aplicativo
 - **[Navegação das telas](https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/wiki/Navegação-de-Telas)**
   - [Tela de Inicio](https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/wiki/Tela-de-Início)
-  - [Mecânicas]()
+  - [Mecânicas](https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/wiki/Tela-de-Mecânicas)
   - [Gameplay]()
   - [História]()
