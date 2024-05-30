@@ -5,7 +5,6 @@ O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris po
 
 ## Link para Vídeo de Funcionamento no Youtube:
 https://youtu.be/opA41VvDlDg
-<br><br><br>
 
 ## Programas/Recursos Utilizados:
 - Visual Studio Code: O Visual Studio Code é um editor de código-fonte desenvolvido pela Microsoft para Windows, Linux e macOS.
