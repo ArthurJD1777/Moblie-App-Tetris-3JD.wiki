@@ -1,10 +1,11 @@
 # Seja Bem-Vindo a Wiki do Tetris 
 O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris pode proporcionar aos jogadores de todas as idades. Nosso objetivo é oferecer uma experiência fluida e agradável, trazendo a nostalgia dos clássicos jogos de Tetris com uma interface moderna e intuitiva. 
 
+<img src="https://as2.ftcdn.net/v2/jpg/05/74/01/81/500_F_574018104_k2V59gKiqWUmAYd1d7sSVzanIpWu2f3v.jpg">
+
 ## Link para Vídeo de Funcionamento no Youtube:
 https://youtu.be/opA41VvDlDg
 <br><br><br>
-<img src="https://as2.ftcdn.net/v2/jpg/05/74/01/81/500_F_574018104_k2V59gKiqWUmAYd1d7sSVzanIpWu2f3v.jpg">
 
 ## Programas/Recursos Utilizados:
 - Visual Studio Code: O Visual Studio Code é um editor de código-fonte desenvolvido pela Microsoft para Windows, Linux e macOS.
