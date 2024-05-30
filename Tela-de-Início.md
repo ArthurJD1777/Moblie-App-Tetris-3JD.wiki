@@ -3,7 +3,7 @@ Na tela de início haverá um título no topo e um menu de três botões central
 E constituirá com uma imagem sobre o antigo Tetris no fundo para melhor compreensão do usuário.
 
 ## Tela Desenvolvida
-[[https://github.com/FilipeCGEtec/Ghost_Goblins_App_Mobile/blob/main/img/img_readme/tela_inicio.png]]
+[[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/main.png]]
 <br><br>
 Esta página de início não existia nos protótipos iniciais do aplicativo, porém foi adicionada para melhorar a experiência do usuário, pois assim fica mais fácil de se mexer no aplicativo e navegar pelas telas.
 
