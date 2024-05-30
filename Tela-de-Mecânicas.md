@@ -1,8 +1,8 @@
 # Tela de Mecânicas
-Nesta tela o usuário poderá ir rolando a tela para baixo e ir explorando várias coisas sobre como jogar o jogo, desde controles do jogo, até condiçoes de vitória ou derrota, para melhor experiência do jogador caso jogue-o.
+Nesta tela o usuário poderá ir rolando a tela para baixo e ir explorando várias coisas sobre como jogar o jogo, desde controles do jogo, até condições de vitória ou derrota, para melhor experiência do jogador caso jogue-o.
 
 ## Protótipo da Tela
-[[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/tela_gameplay.png]]
+[[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/tela_mecanicas.png]]
 
 ## Widgets Utilizados:
 - [Text](https://api.flutter.dev/flutter/widgets/Text-class.html)
