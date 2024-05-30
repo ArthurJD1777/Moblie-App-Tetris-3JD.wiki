@@ -1,7 +1,7 @@
 # Funcionalidade/Navegação das Telas
 ## Diagrama das telas
 
-<img src="" alt="img do diagrama">
+<img src="https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/diagrama.png" alt="img do diagrama">
 
 ## Tela de início
  Será o início do aplicativo, a home page, ele será o cartão de boas-vindas do aplicativo, fazendo com que a partir desta tela o usuário navegue pelas outras telas á partir de três [ElevatedButtons](https://api.flutter.dev/flutter/material/ElevatedButton-class.html) centralizados, sendo um para cada navegação de tela a escolha do usuário.
