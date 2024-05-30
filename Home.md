@@ -1,4 +1,4 @@
-# Seja Bem-Vindo a Wiki do Tetris App
+# Seja Bem-Vindo a Wiki do Tetris 
 O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris pode proporcionar aos jogadores de todas as idades. Nosso objetivo é oferecer uma experiência fluida e agradável, trazendo a nostalgia dos clássicos jogos de Tetris com uma interface moderna e intuitiva. 
 
 ## Link para Vídeo de Funcionamento no Youtube:
