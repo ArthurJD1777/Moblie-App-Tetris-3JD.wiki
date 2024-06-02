@@ -11,6 +11,7 @@ Nesta tela o usuário irá poder desfrutar e ler sobre a história do Tetris, qu
 ## Tela Desenvolvida
 [[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/historia.png]]
 <br><br>
-Esta tela ainda possui a mesma ideia da original, porém sofreu alterações em seu designe para melhor visualização do usuário.
+Esta tela ainda possui a mesma ideia da original, porém sofreu alterações em seu designe para melhor visualização do usuário. Além de tornar uma tela que tenha um sistema de rolagem para guardar melhor os elementos na tela.
 ## Widgets Adicionados:
 - [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
+- [SingleChildScrollView](https://api.flutter.dev/flutter/widgets/SingleChildScrollView-class.html)
