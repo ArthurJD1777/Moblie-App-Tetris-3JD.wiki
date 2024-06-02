@@ -14,4 +14,4 @@ Nesta tela o usuário poderá ir rolando a tela para baixo e ir explorando vári
 <br><br>
 Esta tela não sofreu muitas alterações na visão de programação, porém seu desing foi alterado para ficar melhor visualmente, adicionando mais elementos para explicar melhor a jogabilidade do jogo.
 ## Widgets Adicionados:
-Nenhum Widget diferente do que foi pensado no protótipo foi utilizado no desenvolvimento da tela.
+- [AppBar](https://api.flutter.dev/flutter/material/AppBar-class.html)
