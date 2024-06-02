@@ -1,5 +1,5 @@
 # Tela de Gameplay
-Nesta tela o usuário poderá assistir um breve trecho de uma gameplay referente ao Tetris, para poder despertar interesse no usuário
+Nesta tela o usuário poderá assistir gif que se trata de um breve trecho de uma gameplay referente ao Tetris, para poder despertar interesse no usuário
 
 ## Protótipo da Tela
 [[https://github.com/ArthurJD1777/Moblie-App-Tetris-3JD/blob/main/img_readme/tela_gameplay.png]]
