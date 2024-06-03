@@ -4,7 +4,7 @@ O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris po
 <img src="https://as2.ftcdn.net/v2/jpg/05/74/01/81/500_F_574018104_k2V59gKiqWUmAYd1d7sSVzanIpWu2f3v.jpg">
 
 ## Link para Vídeo de Funcionamento no Youtube:
-https://youtu.be/opA41VvDlDg
+https://youtube.com/shorts/gNAz6kFZTQA?si=u-4Si4j6qQdz-Slq
 
 ## Programas/Recursos Utilizados:
 - [Visual Studio Code](https://code.visualstudio.com)
