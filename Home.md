@@ -6,6 +6,10 @@ O aplicativo foi desenvolvido pensando na diversão e no desafio que o Tetris po
 ## Link para Vídeo de Funcionamento no Youtube:
 https://youtube.com/shorts/gNAz6kFZTQA?si=u-4Si4j6qQdz-Slq
 
+## Arquivo Do Projeto:
+
+[app_tetris - Copia.zip](https://github.com/user-attachments/files/15532419/app_tetris.-.Copia.zip)
+
 ## Programas/Recursos Utilizados:
 - [Visual Studio Code](https://code.visualstudio.com)
 - [Flutter](https://flutter.dev)
